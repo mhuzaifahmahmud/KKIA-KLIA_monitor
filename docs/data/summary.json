@@ -1,63 +1,93 @@
 {
-  "updated": "2026-12-11 01:01 Malaysia time",
+  "updated": "2026-12-12 02:27 Malaysia time",
   "currency": "MYR",
   "min_history": 14,
-  "searches_used": 54,
+  "searches_used": 60,
   "search_limit": 240,
   "items": [
     {
       "label": "KK to KUL",
       "from": "BKI",
       "to": "KUL",
-      "travel_date": "2026-12-11",
-      "days_to_departure": 0,
+      "travel_date": "2026-12-13",
+      "days_to_departure": 1,
       "checks": 2,
       "latest": {
-        "date": "2026-12-11",
-        "price": 639.0,
-        "airline": "Malaysia Airlines",
-        "flight_no": "MH 2613",
-        "dep_time": "09:10"
+        "date": "2026-12-12",
+        "price": 615.0,
+        "airline": "AirAsia",
+        "flight_no": "AK 5135",
+        "dep_time": "06:05"
       },
-      "previous_price": 414.0,
-      "change_vs_prev": 225.0,
-      "first_price": 414.0,
-      "change_vs_first": 225.0,
-      "low": 414.0,
-      "high": 639.0,
+      "previous_price": 372.0,
+      "change_vs_prev": 243.0,
+      "first_price": 372.0,
+      "change_vs_first": 243.0,
+      "low": 372.0,
+      "high": 615.0,
       "series": [
         [
           "2026-11-11",
-          414.0
+          372.0
         ],
         [
-          "2026-12-11",
-          639.0
+          "2026-12-12",
+          615.0
         ]
       ],
       "offers": [
         {
+          "airline": "AirAsia",
+          "flight_no": "AK 5135",
+          "dep_time": "06:05",
+          "price": 615.0
+        },
+        {
+          "airline": "AirAsia",
+          "flight_no": "AK 5134",
+          "dep_time": "18:20",
+          "price": 615.0
+        },
+        {
+          "airline": "AirAsia",
+          "flight_no": "AK 5115",
+          "dep_time": "22:25",
+          "price": 615.0
+        },
+        {
+          "airline": "AirAsia",
+          "flight_no": "AK 5131",
+          "dep_time": "23:25",
+          "price": 615.0
+        },
+        {
           "airline": "Malaysia Airlines",
           "flight_no": "MH 2613",
-          "dep_time": "09:10",
+          "dep_time": "09:50",
+          "price": 639.0
+        },
+        {
+          "airline": "Malaysia Airlines",
+          "flight_no": "MH 2621",
+          "dep_time": "11:55",
+          "price": 639.0
+        },
+        {
+          "airline": "Malaysia Airlines",
+          "flight_no": "MH 2611",
+          "dep_time": "13:00",
+          "price": 639.0
+        },
+        {
+          "airline": "Malaysia Airlines",
+          "flight_no": "MH 2641",
+          "dep_time": "14:35",
           "price": 639.0
         },
         {
           "airline": "Malaysia Airlines",
           "flight_no": "MH 2607",
           "dep_time": "16:05",
-          "price": 639.0
-        },
-        {
-          "airline": "Malaysia Airlines",
-          "flight_no": "MH 2645",
-          "dep_time": "18:00",
-          "price": 639.0
-        },
-        {
-          "airline": "Malaysia Airlines",
-          "flight_no": "MH 2631",
-          "dep_time": "19:05",
           "price": 639.0
         },
         {
@@ -77,56 +107,26 @@
           "flight_no": "MH 2639",
           "dep_time": "22:00",
           "price": 639.0
-        },
-        {
-          "airline": "Firefly",
-          "flight_no": "FY 6539",
-          "dep_time": "07:55",
-          "price": 1049.0
-        },
-        {
-          "airline": "Malaysia Airlines",
-          "flight_no": "MH 2611",
-          "dep_time": "13:05",
-          "price": 1056.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "AK 5115",
-          "dep_time": "22:25",
-          "price": 1125.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "AK 5131",
-          "dep_time": "23:25",
-          "price": 1125.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "AK 5135",
-          "dep_time": "06:05",
-          "price": 1247.0
         }
       ],
       "insight": {
         "price_level": "high",
-        "lowest_price": "639",
+        "lowest_price": "615",
         "typical_low": "310",
         "typical_high": "400"
       },
       "google_history": [
         [
           "2026-10-11",
-          344
+          298
         ],
         [
           "2026-10-12",
-          344
+          298
         ],
         [
           "2026-10-13",
-          344
+          298
         ],
         [
           "2026-10-14",
@@ -186,47 +186,47 @@
         ],
         [
           "2026-10-28",
-          409
+          366
         ],
         [
           "2026-10-29",
-          409
+          366
         ],
         [
           "2026-10-30",
-          409
+          366
         ],
         [
           "2026-10-31",
-          409
+          366
         ],
         [
           "2026-11-01",
-          358
+          322
         ],
         [
           "2026-11-02",
-          358
+          322
         ],
         [
           "2026-11-03",
-          358
+          322
         ],
         [
           "2026-11-04",
-          358
+          322
         ],
         [
           "2026-11-05",
-          358
+          322
         ],
         [
           "2026-11-06",
-          363
+          327
         ],
         [
           "2026-11-07",
-          363
+          327
         ],
         [
           "2026-11-08",
@@ -234,144 +234,148 @@
         ],
         [
           "2026-11-09",
-          363
+          327
         ],
         [
           "2026-11-10",
-          414
+          327
         ],
         [
           "2026-11-11",
-          414
+          372
         ],
         [
           "2026-11-12",
-          414
+          372
         ],
         [
           "2026-11-13",
-          414
+          372
         ],
         [
           "2026-11-14",
-          363
+          327
         ],
         [
           "2026-11-15",
-          363
+          327
         ],
         [
           "2026-11-16",
-          363
+          327
         ],
         [
           "2026-11-17",
-          363
+          327
         ],
         [
           "2026-11-18",
-          399
+          327
         ],
         [
           "2026-11-19",
-          417
+          345
         ],
         [
           "2026-11-20",
-          465
+          345
         ],
         [
           "2026-11-21",
-          465
+          345
         ],
         [
           "2026-11-22",
-          437
+          345
         ],
         [
           "2026-11-23",
-          450
+          361
         ],
         [
           "2026-11-24",
-          450
+          361
         ],
         [
           "2026-11-25",
-          437
+          361
         ],
         [
           "2026-11-26",
-          437
+          361
         ],
         [
           "2026-11-27",
-          497
+          366
         ],
         [
           "2026-11-28",
-          497
+          366
         ],
         [
           "2026-11-29",
-          485
+          366
         ],
         [
           "2026-11-30",
-          442
+          399
         ],
         [
           "2026-12-01",
-          485
+          399
         ],
         [
           "2026-12-02",
-          485
+          399
         ],
         [
           "2026-12-03",
-          544
+          404
         ],
         [
           "2026-12-04",
-          615
+          458
         ],
         [
           "2026-12-05",
-          615
+          450
         ],
         [
           "2026-12-06",
-          544
+          404
         ],
         [
           "2026-12-07",
-          615
+          404
         ],
         [
           "2026-12-08",
-          300
+          439
         ],
         [
           "2026-12-09",
-          639
+          490
         ],
         [
           "2026-12-10",
-          639
+          490
+        ],
+        [
+          "2026-12-11",
+          615
         ]
       ],
       "stats": {
         "rises": 1,
         "drops": 0,
         "unchanged": 0,
-        "avg_rise": 225.0,
+        "avg_rise": 243.0,
         "avg_drop": null,
         "rise_share": 1.0
       },
       "signal": "BOOK NOW",
       "reasons": [
-        "Only 0 days to departure, little time left to wait.",
+        "Only 1 days to departure, little time left to wait.",
         "Google rates this price as high (typical RM 310 to 400)."
       ],
       "forecast": {
@@ -383,133 +387,8 @@
       "label": "KK to KUL",
       "from": "BKI",
       "to": "KUL",
-      "travel_date": "2026-12-13",
-      "days_to_departure": 2,
-      "checks": 1,
-      "latest": {
-        "date": "2026-11-11",
-        "price": 372.0,
-        "airline": "AirAsia",
-        "flight_no": "",
-        "dep_time": "06:05"
-      },
-      "previous_price": null,
-      "change_vs_prev": null,
-      "first_price": 372.0,
-      "change_vs_first": 0.0,
-      "low": 372.0,
-      "high": 372.0,
-      "series": [
-        [
-          "2026-11-11",
-          372.0
-        ]
-      ],
-      "offers": [
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "06:05",
-          "price": 372.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "07:05",
-          "price": 372.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "22:25",
-          "price": 372.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "15:00",
-          "price": 414.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "18:20",
-          "price": 414.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "09:15",
-          "price": 414.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "20:50",
-          "price": 414.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "13:00",
-          "price": 457.0
-        },
-        {
-          "airline": "Malaysia Airlines",
-          "flight_no": "",
-          "dep_time": "05:20",
-          "price": 484.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "23:25",
-          "price": 525.0
-        },
-        {
-          "airline": "Malaysia Airlines",
-          "flight_no": "",
-          "dep_time": "22:00",
-          "price": 582.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "11:25",
-          "price": 595.0
-        }
-      ],
-      "insight": {
-        "price_level": "high",
-        "lowest_price": "372",
-        "typical_low": "",
-        "typical_high": ""
-      },
-      "google_history": [],
-      "stats": {
-        "rises": 0,
-        "drops": 0,
-        "unchanged": 0,
-        "avg_rise": null,
-        "avg_drop": null,
-        "rise_share": null
-      },
-      "signal": "BOOK NOW",
-      "reasons": [
-        "Only 2 days to departure, little time left to wait.",
-        "Google rates this price as high."
-      ],
-      "forecast": {
-        "expected_7d": null,
-        "confidence": "low"
-      }
-    },
-    {
-      "label": "KK to KUL",
-      "from": "BKI",
-      "to": "KUL",
       "travel_date": "2026-12-15",
-      "days_to_departure": 4,
+      "days_to_departure": 3,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -621,7 +500,7 @@
       },
       "signal": "BOOK NOW",
       "reasons": [
-        "Only 4 days to departure, little time left to wait.",
+        "Only 3 days to departure, little time left to wait.",
         "Google rates this price as high."
       ],
       "forecast": {
@@ -634,7 +513,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2026-12-17",
-      "days_to_departure": 6,
+      "days_to_departure": 5,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -746,7 +625,7 @@
       },
       "signal": "BOOK NOW",
       "reasons": [
-        "Only 6 days to departure, little time left to wait.",
+        "Only 5 days to departure, little time left to wait.",
         "Google rates this price as high."
       ],
       "forecast": {
@@ -759,7 +638,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2026-12-19",
-      "days_to_departure": 8,
+      "days_to_departure": 7,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -869,9 +748,9 @@
         "avg_drop": null,
         "rise_share": null
       },
-      "signal": "BOOK SOON",
+      "signal": "BOOK NOW",
       "reasons": [
-        "Inside 3 weeks of departure, when waiting gets riskier.",
+        "Only 7 days to departure, little time left to wait.",
         "Google rates this price as high."
       ],
       "forecast": {
@@ -884,7 +763,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2026-12-21",
-      "days_to_departure": 10,
+      "days_to_departure": 9,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -1009,7 +888,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2026-12-23",
-      "days_to_departure": 12,
+      "days_to_departure": 11,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -1134,7 +1013,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2026-12-25",
-      "days_to_departure": 14,
+      "days_to_departure": 13,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -1259,7 +1138,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2026-12-27",
-      "days_to_departure": 16,
+      "days_to_departure": 15,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -1384,7 +1263,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2026-12-29",
-      "days_to_departure": 18,
+      "days_to_departure": 17,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -1509,7 +1388,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2026-12-31",
-      "days_to_departure": 20,
+      "days_to_departure": 19,
       "checks": 22,
       "latest": {
         "date": "2026-12-03",
@@ -1967,7 +1846,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-01-02",
-      "days_to_departure": 22,
+      "days_to_departure": 21,
       "checks": 3,
       "latest": {
         "date": "2026-12-05",
@@ -2330,9 +2209,10 @@
         "avg_drop": null,
         "rise_share": 0.5
       },
-      "signal": "WAIT",
+      "signal": "BOOK SOON",
       "reasons": [
-        "Google rates this price as high for the route."
+        "Inside 3 weeks of departure, when waiting gets riskier.",
+        "Google rates this price as high (typical RM 145 to 320)."
       ],
       "forecast": {
         "expected_7d": null,
@@ -2344,7 +2224,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-01-04",
-      "days_to_departure": 24,
+      "days_to_departure": 23,
       "checks": 4,
       "latest": {
         "date": "2026-12-09",
@@ -2725,7 +2605,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-01-06",
-      "days_to_departure": 26,
+      "days_to_departure": 25,
       "checks": 2,
       "latest": {
         "date": "2026-12-11",
@@ -3103,119 +2983,373 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-01-08",
-      "days_to_departure": 28,
-      "checks": 1,
+      "days_to_departure": 27,
+      "checks": 2,
       "latest": {
-        "date": "2026-11-11",
-        "price": 355.0,
-        "airline": "Malaysia Airlines",
-        "flight_no": "",
-        "dep_time": "05:20"
+        "date": "2026-12-12",
+        "price": 307.0,
+        "airline": "AirAsia",
+        "flight_no": "AK 5115",
+        "dep_time": "22:25"
       },
-      "previous_price": null,
-      "change_vs_prev": null,
+      "previous_price": 355.0,
+      "change_vs_prev": -48.0,
       "first_price": 355.0,
-      "change_vs_first": 0.0,
-      "low": 355.0,
+      "change_vs_first": -48.0,
+      "low": 307.0,
       "high": 355.0,
       "series": [
         [
           "2026-11-11",
           355.0
+        ],
+        [
+          "2026-12-12",
+          307.0
         ]
       ],
       "offers": [
         {
-          "airline": "Malaysia Airlines",
-          "flight_no": "",
-          "dep_time": "05:20",
-          "price": 355.0
-        },
-        {
-          "airline": "Malaysia Airlines",
-          "flight_no": "",
-          "dep_time": "22:00",
-          "price": 355.0
-        },
-        {
           "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "13:00",
-          "price": 366.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "06:05",
-          "price": 366.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "07:05",
-          "price": 366.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "11:25",
-          "price": 366.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "16:55",
-          "price": 366.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "20:50",
-          "price": 366.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
+          "flight_no": "AK 5115",
           "dep_time": "22:25",
-          "price": 366.0
+          "price": 307.0
         },
         {
           "airline": "AirAsia",
-          "flight_no": "",
+          "flight_no": "AK 5131",
           "dep_time": "23:25",
-          "price": 366.0
+          "price": 307.0
         },
         {
           "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "09:15",
-          "price": 398.0
+          "flight_no": "AK 5141",
+          "dep_time": "20:50",
+          "price": 361.0
         },
         {
           "airline": "AirAsia",
-          "flight_no": "",
+          "flight_no": "AK 5137",
+          "dep_time": "16:55",
+          "price": 415.0
+        },
+        {
+          "airline": "AirAsia",
+          "flight_no": "AK 5134",
+          "dep_time": "18:20",
+          "price": 415.0
+        },
+        {
+          "airline": "Malaysia Airlines",
+          "flight_no": "MH 2631",
+          "dep_time": "19:05",
+          "price": 450.0
+        },
+        {
+          "airline": "AirAsia",
+          "flight_no": "AK 5107",
+          "dep_time": "11:25",
+          "price": 452.0
+        },
+        {
+          "airline": "AirAsia",
+          "flight_no": "AK 5111",
+          "dep_time": "07:05",
+          "price": 524.0
+        },
+        {
+          "airline": "AirAsia",
+          "flight_no": "AK 5105",
           "dep_time": "10:05",
-          "price": 398.0
+          "price": 524.0
+        },
+        {
+          "airline": "AirAsia",
+          "flight_no": "AK 5139",
+          "dep_time": "15:00",
+          "price": 524.0
+        },
+        {
+          "airline": "Malaysia Airlines",
+          "flight_no": "MH 2621",
+          "dep_time": "11:55",
+          "price": 540.0
+        },
+        {
+          "airline": "Malaysia Airlines",
+          "flight_no": "MH 2611",
+          "dep_time": "13:05",
+          "price": 540.0
         }
       ],
       "insight": {
-        "price_level": "high",
-        "lowest_price": "355",
-        "typical_low": "",
-        "typical_high": ""
+        "price_level": "typical",
+        "lowest_price": "307",
+        "typical_low": "145",
+        "typical_high": "320"
       },
-      "google_history": [],
+      "google_history": [
+        [
+          "2026-10-11",
+          250
+        ],
+        [
+          "2026-10-12",
+          250
+        ],
+        [
+          "2026-10-13",
+          250
+        ],
+        [
+          "2026-10-14",
+          250
+        ],
+        [
+          "2026-10-15",
+          250
+        ],
+        [
+          "2026-10-16",
+          250
+        ],
+        [
+          "2026-10-17",
+          250
+        ],
+        [
+          "2026-10-18",
+          250
+        ],
+        [
+          "2026-10-19",
+          313
+        ],
+        [
+          "2026-10-20",
+          313
+        ],
+        [
+          "2026-10-21",
+          313
+        ],
+        [
+          "2026-10-22",
+          313
+        ],
+        [
+          "2026-10-23",
+          324
+        ],
+        [
+          "2026-10-24",
+          324
+        ],
+        [
+          "2026-10-25",
+          324
+        ],
+        [
+          "2026-10-26",
+          324
+        ],
+        [
+          "2026-10-27",
+          324
+        ],
+        [
+          "2026-10-28",
+          324
+        ],
+        [
+          "2026-10-29",
+          324
+        ],
+        [
+          "2026-10-30",
+          324
+        ],
+        [
+          "2026-10-31",
+          324
+        ],
+        [
+          "2026-11-01",
+          277
+        ],
+        [
+          "2026-11-02",
+          277
+        ],
+        [
+          "2026-11-03",
+          277
+        ],
+        [
+          "2026-11-04",
+          277
+        ],
+        [
+          "2026-11-05",
+          277
+        ],
+        [
+          "2026-11-06",
+          282
+        ],
+        [
+          "2026-11-07",
+          282
+        ],
+        [
+          "2026-11-08",
+          282
+        ],
+        [
+          "2026-11-09",
+          268
+        ],
+        [
+          "2026-11-10",
+          322
+        ],
+        [
+          "2026-11-11",
+          355
+        ],
+        [
+          "2026-11-12",
+          355
+        ],
+        [
+          "2026-11-13",
+          355
+        ],
+        [
+          "2026-11-14",
+          322
+        ],
+        [
+          "2026-11-15",
+          322
+        ],
+        [
+          "2026-11-16",
+          322
+        ],
+        [
+          "2026-11-17",
+          322
+        ],
+        [
+          "2026-11-18",
+          322
+        ],
+        [
+          "2026-11-19",
+          268
+        ],
+        [
+          "2026-11-20",
+          268
+        ],
+        [
+          "2026-11-21",
+          268
+        ],
+        [
+          "2026-11-22",
+          322
+        ],
+        [
+          "2026-11-23",
+          337
+        ],
+        [
+          "2026-11-24",
+          337
+        ],
+        [
+          "2026-11-25",
+          337
+        ],
+        [
+          "2026-11-26",
+          337
+        ],
+        [
+          "2026-11-27",
+          342
+        ],
+        [
+          "2026-11-28",
+          342
+        ],
+        [
+          "2026-11-29",
+          342
+        ],
+        [
+          "2026-11-30",
+          372
+        ],
+        [
+          "2026-12-01",
+          415
+        ],
+        [
+          "2026-12-02",
+          415
+        ],
+        [
+          "2026-12-03",
+          372
+        ],
+        [
+          "2026-12-04",
+          415
+        ],
+        [
+          "2026-12-05",
+          415
+        ],
+        [
+          "2026-12-06",
+          249
+        ],
+        [
+          "2026-12-07",
+          361
+        ],
+        [
+          "2026-12-08",
+          332
+        ],
+        [
+          "2026-12-09",
+          283
+        ],
+        [
+          "2026-12-10",
+          283
+        ],
+        [
+          "2026-12-11",
+          307
+        ]
+      ],
       "stats": {
         "rises": 0,
-        "drops": 0,
+        "drops": 1,
         "unchanged": 0,
         "avg_rise": null,
-        "avg_drop": null,
-        "rise_share": null
+        "avg_drop": -48.0,
+        "rise_share": 0.0
       },
-      "signal": "WAIT",
+      "signal": "WATCH",
       "reasons": [
-        "Google rates this price as high for the route."
+        "Still collecting history (2 of 14 daily checks needed for the trend rule).",
+        "Google rates this price as typical (typical RM 145 to 320)."
       ],
       "forecast": {
         "expected_7d": null,
@@ -3227,7 +3361,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-01-10",
-      "days_to_departure": 30,
+      "days_to_departure": 29,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -3351,7 +3485,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-01-12",
-      "days_to_departure": 32,
+      "days_to_departure": 31,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -3475,7 +3609,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-01-14",
-      "days_to_departure": 34,
+      "days_to_departure": 33,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -3599,7 +3733,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-01-16",
-      "days_to_departure": 36,
+      "days_to_departure": 35,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -3723,7 +3857,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-01-18",
-      "days_to_departure": 38,
+      "days_to_departure": 37,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -3847,7 +3981,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-01-20",
-      "days_to_departure": 40,
+      "days_to_departure": 39,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -3971,7 +4105,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-01-22",
-      "days_to_departure": 42,
+      "days_to_departure": 41,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -4095,7 +4229,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-01-24",
-      "days_to_departure": 44,
+      "days_to_departure": 43,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -4219,7 +4353,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-01-26",
-      "days_to_departure": 46,
+      "days_to_departure": 45,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -4343,7 +4477,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-01-28",
-      "days_to_departure": 48,
+      "days_to_departure": 47,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -4467,7 +4601,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-01-30",
-      "days_to_departure": 50,
+      "days_to_departure": 49,
       "checks": 23,
       "latest": {
         "date": "2026-12-04",
@@ -4925,7 +5059,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-02-01",
-      "days_to_departure": 52,
+      "days_to_departure": 51,
       "checks": 6,
       "latest": {
         "date": "2026-12-11",
@@ -5319,115 +5453,368 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-02-03",
-      "days_to_departure": 54,
-      "checks": 1,
+      "days_to_departure": 53,
+      "checks": 2,
       "latest": {
-        "date": "2026-11-11",
-        "price": 302.0,
+        "date": "2026-12-12",
+        "price": 307.0,
         "airline": "AirAsia",
-        "flight_no": "",
-        "dep_time": "23:25"
+        "flight_no": "AK 5137",
+        "dep_time": "16:55"
       },
-      "previous_price": null,
-      "change_vs_prev": null,
+      "previous_price": 302.0,
+      "change_vs_prev": 5.0,
       "first_price": 302.0,
-      "change_vs_first": 0.0,
+      "change_vs_first": 5.0,
       "low": 302.0,
-      "high": 302.0,
+      "high": 307.0,
       "series": [
         [
           "2026-11-11",
           302.0
+        ],
+        [
+          "2026-12-12",
+          307.0
         ]
       ],
       "offers": [
         {
           "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "23:25",
-          "price": 302.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "13:00",
-          "price": 366.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "06:05",
-          "price": 366.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "07:05",
-          "price": 366.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "09:15",
-          "price": 366.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "10:05",
-          "price": 366.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "11:25",
-          "price": 366.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "15:00",
-          "price": 366.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
+          "flight_no": "AK 5137",
           "dep_time": "16:55",
-          "price": 366.0
+          "price": 307.0
         },
         {
           "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "18:20",
-          "price": 366.0
+          "flight_no": "AK 5135",
+          "dep_time": "06:05",
+          "price": 307.0
         },
         {
           "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "20:50",
-          "price": 366.0
+          "flight_no": "AK 5111",
+          "dep_time": "07:05",
+          "price": 307.0
         },
         {
           "airline": "AirAsia",
-          "flight_no": "",
+          "flight_no": "AK 5115",
           "dep_time": "22:25",
-          "price": 366.0
+          "price": 307.0
+        },
+        {
+          "airline": "AirAsia",
+          "flight_no": "AK 5131",
+          "dep_time": "23:25",
+          "price": 307.0
+        },
+        {
+          "airline": "AirAsia",
+          "flight_no": "AK 5105",
+          "dep_time": "10:05",
+          "price": 361.0
+        },
+        {
+          "airline": "AirAsia",
+          "flight_no": "AK 5107",
+          "dep_time": "11:25",
+          "price": 361.0
+        },
+        {
+          "airline": "AirAsia",
+          "flight_no": "AK 5113",
+          "dep_time": "13:00",
+          "price": 361.0
+        },
+        {
+          "airline": "AirAsia",
+          "flight_no": "AK 5139",
+          "dep_time": "15:00",
+          "price": 361.0
+        },
+        {
+          "airline": "AirAsia",
+          "flight_no": "AK 5134",
+          "dep_time": "18:20",
+          "price": 361.0
+        },
+        {
+          "airline": "AirAsia",
+          "flight_no": "AK 5141",
+          "dep_time": "20:50",
+          "price": 361.0
+        },
+        {
+          "airline": "Malaysia Airlines",
+          "flight_no": "MH 2611",
+          "dep_time": "13:05",
+          "price": 390.0
         }
       ],
       "insight": {
         "price_level": "high",
-        "lowest_price": "302",
-        "typical_low": "",
-        "typical_high": ""
+        "lowest_price": "307",
+        "typical_low": "145",
+        "typical_high": "280"
       },
-      "google_history": [],
+      "google_history": [
+        [
+          "2026-10-11",
+          311
+        ],
+        [
+          "2026-10-12",
+          311
+        ],
+        [
+          "2026-10-13",
+          311
+        ],
+        [
+          "2026-10-14",
+          311
+        ],
+        [
+          "2026-10-15",
+          311
+        ],
+        [
+          "2026-10-16",
+          311
+        ],
+        [
+          "2026-10-17",
+          311
+        ],
+        [
+          "2026-10-18",
+          311
+        ],
+        [
+          "2026-10-19",
+          313
+        ],
+        [
+          "2026-10-20",
+          313
+        ],
+        [
+          "2026-10-21",
+          313
+        ],
+        [
+          "2026-10-22",
+          313
+        ],
+        [
+          "2026-10-23",
+          324
+        ],
+        [
+          "2026-10-24",
+          324
+        ],
+        [
+          "2026-10-25",
+          324
+        ],
+        [
+          "2026-10-26",
+          324
+        ],
+        [
+          "2026-10-27",
+          324
+        ],
+        [
+          "2026-10-28",
+          324
+        ],
+        [
+          "2026-10-29",
+          324
+        ],
+        [
+          "2026-10-30",
+          324
+        ],
+        [
+          "2026-10-31",
+          324
+        ],
+        [
+          "2026-11-01",
+          324
+        ],
+        [
+          "2026-11-02",
+          324
+        ],
+        [
+          "2026-11-03",
+          324
+        ],
+        [
+          "2026-11-04",
+          324
+        ],
+        [
+          "2026-11-05",
+          324
+        ],
+        [
+          "2026-11-06",
+          329
+        ],
+        [
+          "2026-11-07",
+          329
+        ],
+        [
+          "2026-11-08",
+          329
+        ],
+        [
+          "2026-11-09",
+          302
+        ],
+        [
+          "2026-11-10",
+          302
+        ],
+        [
+          "2026-11-11",
+          302
+        ],
+        [
+          "2026-11-12",
+          302
+        ],
+        [
+          "2026-11-13",
+          302
+        ],
+        [
+          "2026-11-14",
+          302
+        ],
+        [
+          "2026-11-15",
+          302
+        ],
+        [
+          "2026-11-16",
+          302
+        ],
+        [
+          "2026-11-17",
+          302
+        ],
+        [
+          "2026-11-18",
+          302
+        ],
+        [
+          "2026-11-19",
+          302
+        ],
+        [
+          "2026-11-20",
+          302
+        ],
+        [
+          "2026-11-21",
+          302
+        ],
+        [
+          "2026-11-22",
+          302
+        ],
+        [
+          "2026-11-23",
+          302
+        ],
+        [
+          "2026-11-24",
+          302
+        ],
+        [
+          "2026-11-25",
+          302
+        ],
+        [
+          "2026-11-26",
+          366
+        ],
+        [
+          "2026-11-27",
+          372
+        ],
+        [
+          "2026-11-28",
+          372
+        ],
+        [
+          "2026-11-29",
+          372
+        ],
+        [
+          "2026-11-30",
+          372
+        ],
+        [
+          "2026-12-01",
+          372
+        ],
+        [
+          "2026-12-02",
+          372
+        ],
+        [
+          "2026-12-03",
+          331
+        ],
+        [
+          "2026-12-04",
+          307
+        ],
+        [
+          "2026-12-05",
+          307
+        ],
+        [
+          "2026-12-06",
+          307
+        ],
+        [
+          "2026-12-07",
+          307
+        ],
+        [
+          "2026-12-08",
+          307
+        ],
+        [
+          "2026-12-09",
+          307
+        ],
+        [
+          "2026-12-10",
+          307
+        ],
+        [
+          "2026-12-11",
+          307
+        ]
+      ],
       "stats": {
-        "rises": 0,
+        "rises": 1,
         "drops": 0,
         "unchanged": 0,
-        "avg_rise": null,
+        "avg_rise": 5.0,
         "avg_drop": null,
-        "rise_share": null
+        "rise_share": 1.0
       },
       "signal": "WAIT",
       "reasons": [
@@ -5443,7 +5830,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-02-05",
-      "days_to_departure": 56,
+      "days_to_departure": 55,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -5567,7 +5954,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-02-07",
-      "days_to_departure": 58,
+      "days_to_departure": 57,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -5691,7 +6078,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-02-09",
-      "days_to_departure": 60,
+      "days_to_departure": 59,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -5815,7 +6202,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-02-11",
-      "days_to_departure": 62,
+      "days_to_departure": 61,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -5939,7 +6326,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-02-13",
-      "days_to_departure": 64,
+      "days_to_departure": 63,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -6063,7 +6450,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-02-15",
-      "days_to_departure": 66,
+      "days_to_departure": 65,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -6187,7 +6574,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-02-17",
-      "days_to_departure": 68,
+      "days_to_departure": 67,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -6311,7 +6698,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-02-19",
-      "days_to_departure": 70,
+      "days_to_departure": 69,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -6436,7 +6823,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-02-21",
-      "days_to_departure": 72,
+      "days_to_departure": 71,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -6560,7 +6947,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-02-23",
-      "days_to_departure": 74,
+      "days_to_departure": 73,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -6684,7 +7071,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-02-25",
-      "days_to_departure": 76,
+      "days_to_departure": 75,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -6808,7 +7195,7 @@
       "from": "BKI",
       "to": "KUL",
       "travel_date": "2027-02-27",
-      "days_to_departure": 78,
+      "days_to_departure": 77,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -6931,62 +7318,50 @@
       "label": "KUL to KK",
       "from": "KUL",
       "to": "BKI",
-      "travel_date": "2026-12-11",
-      "days_to_departure": 0,
+      "travel_date": "2026-12-13",
+      "days_to_departure": 1,
       "checks": 2,
       "latest": {
-        "date": "2026-12-11",
-        "price": 562.0,
-        "airline": "Batik Air",
-        "flight_no": "OD 1004",
-        "dep_time": "13:30"
+        "date": "2026-12-12",
+        "price": 639.0,
+        "airline": "Malaysia Airlines",
+        "flight_no": "MH 2646",
+        "dep_time": "11:10"
       },
-      "previous_price": 372.0,
-      "change_vs_prev": 190.0,
-      "first_price": 372.0,
-      "change_vs_first": 190.0,
-      "low": 372.0,
-      "high": 562.0,
+      "previous_price": 414.0,
+      "change_vs_prev": 225.0,
+      "first_price": 414.0,
+      "change_vs_first": 225.0,
+      "low": 414.0,
+      "high": 639.0,
       "series": [
         [
           "2026-11-11",
-          372.0
+          414.0
         ],
         [
-          "2026-12-11",
-          562.0
+          "2026-12-12",
+          639.0
         ]
       ],
       "offers": [
         {
-          "airline": "Batik Air",
-          "flight_no": "OD 1004",
-          "dep_time": "13:30",
-          "price": 562.0
-        },
-        {
           "airline": "Malaysia Airlines",
-          "flight_no": "MH 2638",
-          "dep_time": "18:30",
+          "flight_no": "MH 2646",
+          "dep_time": "11:10",
           "price": 639.0
         },
         {
           "airline": "Malaysia Airlines",
-          "flight_no": "MH 2606",
-          "dep_time": "20:10",
-          "price": 639.0
+          "flight_no": "MH 2614",
+          "dep_time": "12:40",
+          "price": 758.0
         },
         {
           "airline": "Malaysia Airlines",
-          "flight_no": "MH 2628",
-          "dep_time": "21:00",
-          "price": 639.0
-        },
-        {
-          "airline": "Malaysia Airlines",
-          "flight_no": "MH 2626",
-          "dep_time": "22:15",
-          "price": 639.0
+          "flight_no": "MH 2616",
+          "dep_time": "14:25",
+          "price": 758.0
         },
         {
           "airline": "Malaysia Airlines",
@@ -6995,28 +7370,34 @@
           "price": 758.0
         },
         {
-          "airline": "Batik Air",
-          "flight_no": "OD 1002",
-          "dep_time": "07:30",
-          "price": 795.0
+          "airline": "Malaysia Airlines",
+          "flight_no": "MH 2612",
+          "dep_time": "08:25",
+          "price": 758.0
         },
         {
-          "airline": "AirAsia",
-          "flight_no": "AK 5142",
-          "dep_time": "17:30",
-          "price": 799.0
+          "airline": "Malaysia Airlines",
+          "flight_no": "MH 2610",
+          "dep_time": "09:35",
+          "price": 758.0
         },
         {
-          "airline": "AirAsia",
-          "flight_no": "AK 5130",
-          "dep_time": "20:10",
-          "price": 799.0
+          "airline": "Malaysia Airlines",
+          "flight_no": "MH 2626",
+          "dep_time": "22:15",
+          "price": 758.0
         },
         {
           "airline": "Firefly",
           "flight_no": "FY 2530",
           "dep_time": "06:50",
-          "price": 857.0
+          "price": 829.0
+        },
+        {
+          "airline": "AirAsia",
+          "flight_no": "AK 5108",
+          "dep_time": "06:05",
+          "price": 891.0
         },
         {
           "airline": "AirAsia",
@@ -7026,154 +7407,281 @@
         },
         {
           "airline": "AirAsia",
-          "flight_no": "AK 5112",
-          "dep_time": "16:00",
+          "flight_no": "AK 5136",
+          "dep_time": "09:20",
           "price": 891.0
+        },
+        {
+          "airline": "Malaysia Airlines",
+          "flight_no": "MH 2628",
+          "dep_time": "21:00",
+          "price": 897.0
         }
       ],
       "insight": {
-        "price_level": "",
-        "lowest_price": "",
-        "typical_low": "",
-        "typical_high": ""
+        "price_level": "high",
+        "lowest_price": "639",
+        "typical_low": "320",
+        "typical_high": "485"
       },
-      "google_history": [],
+      "google_history": [
+        [
+          "2026-10-12",
+          474
+        ],
+        [
+          "2026-10-13",
+          344
+        ],
+        [
+          "2026-10-14",
+          344
+        ],
+        [
+          "2026-10-15",
+          381
+        ],
+        [
+          "2026-10-16",
+          381
+        ],
+        [
+          "2026-10-17",
+          223
+        ],
+        [
+          "2026-10-18",
+          377
+        ],
+        [
+          "2026-10-19",
+          377
+        ],
+        [
+          "2026-10-20",
+          409
+        ],
+        [
+          "2026-10-21",
+          409
+        ],
+        [
+          "2026-10-22",
+          409
+        ],
+        [
+          "2026-10-23",
+          409
+        ],
+        [
+          "2026-10-24",
+          366
+        ],
+        [
+          "2026-10-25",
+          409
+        ],
+        [
+          "2026-10-26",
+          409
+        ],
+        [
+          "2026-10-27",
+          409
+        ],
+        [
+          "2026-10-28",
+          409
+        ],
+        [
+          "2026-10-29",
+          409
+        ],
+        [
+          "2026-10-30",
+          409
+        ],
+        [
+          "2026-10-31",
+          409
+        ],
+        [
+          "2026-11-01",
+          358
+        ],
+        [
+          "2026-11-02",
+          358
+        ],
+        [
+          "2026-11-03",
+          358
+        ],
+        [
+          "2026-11-04",
+          358
+        ],
+        [
+          "2026-11-05",
+          394
+        ],
+        [
+          "2026-11-06",
+          399
+        ],
+        [
+          "2026-11-07",
+          399
+        ],
+        [
+          "2026-11-08",
+          399
+        ],
+        [
+          "2026-11-09",
+          399
+        ],
+        [
+          "2026-11-10",
+          414
+        ],
+        [
+          "2026-11-11",
+          457
+        ],
+        [
+          "2026-11-12",
+          414
+        ],
+        [
+          "2026-11-13",
+          414
+        ],
+        [
+          "2026-11-14",
+          363
+        ],
+        [
+          "2026-11-15",
+          363
+        ],
+        [
+          "2026-11-16",
+          363
+        ],
+        [
+          "2026-11-17",
+          457
+        ],
+        [
+          "2026-11-18",
+          457
+        ],
+        [
+          "2026-11-19",
+          457
+        ],
+        [
+          "2026-11-20",
+          525
+        ],
+        [
+          "2026-11-21",
+          465
+        ],
+        [
+          "2026-11-22",
+          488
+        ],
+        [
+          "2026-11-23",
+          488
+        ],
+        [
+          "2026-11-24",
+          488
+        ],
+        [
+          "2026-11-25",
+          437
+        ],
+        [
+          "2026-11-26",
+          437
+        ],
+        [
+          "2026-11-27",
+          497
+        ],
+        [
+          "2026-11-28",
+          497
+        ],
+        [
+          "2026-11-29",
+          485
+        ],
+        [
+          "2026-11-30",
+          485
+        ],
+        [
+          "2026-12-01",
+          485
+        ],
+        [
+          "2026-12-02",
+          544
+        ],
+        [
+          "2026-12-03",
+          527
+        ],
+        [
+          "2026-12-04",
+          527
+        ],
+        [
+          "2026-12-05",
+          527
+        ],
+        [
+          "2026-12-06",
+          527
+        ],
+        [
+          "2026-12-07",
+          512
+        ],
+        [
+          "2026-12-08",
+          520
+        ],
+        [
+          "2026-12-09",
+          588
+        ],
+        [
+          "2026-12-10",
+          617
+        ],
+        [
+          "2026-12-11",
+          639
+        ]
+      ],
       "stats": {
         "rises": 1,
         "drops": 0,
         "unchanged": 0,
-        "avg_rise": 190.0,
+        "avg_rise": 225.0,
         "avg_drop": null,
         "rise_share": 1.0
       },
       "signal": "BOOK NOW",
       "reasons": [
-        "Only 0 days to departure, little time left to wait."
-      ],
-      "forecast": {
-        "expected_7d": null,
-        "confidence": "low"
-      }
-    },
-    {
-      "label": "KUL to KK",
-      "from": "KUL",
-      "to": "BKI",
-      "travel_date": "2026-12-13",
-      "days_to_departure": 2,
-      "checks": 1,
-      "latest": {
-        "date": "2026-11-11",
-        "price": 414.0,
-        "airline": "AirAsia",
-        "flight_no": "",
-        "dep_time": "10:05"
-      },
-      "previous_price": null,
-      "change_vs_prev": null,
-      "first_price": 414.0,
-      "change_vs_first": 0.0,
-      "low": 414.0,
-      "high": 414.0,
-      "series": [
-        [
-          "2026-11-11",
-          414.0
-        ]
-      ],
-      "offers": [
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "10:05",
-          "price": 414.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "11:45",
-          "price": 414.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "20:10",
-          "price": 414.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "06:05",
-          "price": 457.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "13:40",
-          "price": 457.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "15:05",
-          "price": 457.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "16:00",
-          "price": 457.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "17:30",
-          "price": 457.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "19:10",
-          "price": 457.0
-        },
-        {
-          "airline": "Malaysia Airlines",
-          "flight_no": "",
-          "dep_time": "21:00",
-          "price": 582.0
-        },
-        {
-          "airline": "Malaysia Airlines",
-          "flight_no": "",
-          "dep_time": "22:15",
-          "price": 582.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "08:00",
-          "price": 595.0
-        }
-      ],
-      "insight": {
-        "price_level": "high",
-        "lowest_price": "414",
-        "typical_low": "",
-        "typical_high": ""
-      },
-      "google_history": [],
-      "stats": {
-        "rises": 0,
-        "drops": 0,
-        "unchanged": 0,
-        "avg_rise": null,
-        "avg_drop": null,
-        "rise_share": null
-      },
-      "signal": "BOOK NOW",
-      "reasons": [
-        "Only 2 days to departure, little time left to wait.",
-        "Google rates this price as high."
+        "Only 1 days to departure, little time left to wait.",
+        "Google rates this price as high (typical RM 320 to 485)."
       ],
       "forecast": {
         "expected_7d": null,
@@ -7185,7 +7693,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2026-12-15",
-      "days_to_departure": 4,
+      "days_to_departure": 3,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -7297,7 +7805,7 @@
       },
       "signal": "BOOK NOW",
       "reasons": [
-        "Only 4 days to departure, little time left to wait.",
+        "Only 3 days to departure, little time left to wait.",
         "Google rates this price as high."
       ],
       "forecast": {
@@ -7310,7 +7818,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2026-12-17",
-      "days_to_departure": 6,
+      "days_to_departure": 5,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -7422,7 +7930,7 @@
       },
       "signal": "BOOK NOW",
       "reasons": [
-        "Only 6 days to departure, little time left to wait.",
+        "Only 5 days to departure, little time left to wait.",
         "Google rates this price as high."
       ],
       "forecast": {
@@ -7435,7 +7943,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2026-12-19",
-      "days_to_departure": 8,
+      "days_to_departure": 7,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -7545,9 +8053,9 @@
         "avg_drop": null,
         "rise_share": null
       },
-      "signal": "BOOK SOON",
+      "signal": "BOOK NOW",
       "reasons": [
-        "Inside 3 weeks of departure, when waiting gets riskier.",
+        "Only 7 days to departure, little time left to wait.",
         "Google rates this price as high."
       ],
       "forecast": {
@@ -7560,7 +8068,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2026-12-21",
-      "days_to_departure": 10,
+      "days_to_departure": 9,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -7685,7 +8193,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2026-12-23",
-      "days_to_departure": 12,
+      "days_to_departure": 11,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -7810,7 +8318,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2026-12-25",
-      "days_to_departure": 14,
+      "days_to_departure": 13,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -7935,7 +8443,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2026-12-27",
-      "days_to_departure": 16,
+      "days_to_departure": 15,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -8060,7 +8568,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2026-12-29",
-      "days_to_departure": 18,
+      "days_to_departure": 17,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -8185,7 +8693,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2026-12-31",
-      "days_to_departure": 20,
+      "days_to_departure": 19,
       "checks": 22,
       "latest": {
         "date": "2026-12-03",
@@ -8643,7 +9151,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-01-02",
-      "days_to_departure": 22,
+      "days_to_departure": 21,
       "checks": 2,
       "latest": {
         "date": "2026-12-04",
@@ -9002,9 +9510,10 @@
         "avg_drop": null,
         "rise_share": 1.0
       },
-      "signal": "WAIT",
+      "signal": "BOOK SOON",
       "reasons": [
-        "Google rates this price as high for the route."
+        "Inside 3 weeks of departure, when waiting gets riskier.",
+        "Google rates this price as high (typical RM 145 to 305)."
       ],
       "forecast": {
         "expected_7d": null,
@@ -9016,7 +9525,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-01-04",
-      "days_to_departure": 24,
+      "days_to_departure": 23,
       "checks": 5,
       "latest": {
         "date": "2026-12-09",
@@ -9402,7 +9911,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-01-06",
-      "days_to_departure": 26,
+      "days_to_departure": 25,
       "checks": 2,
       "latest": {
         "date": "2026-12-11",
@@ -9780,119 +10289,373 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-01-08",
-      "days_to_departure": 28,
-      "checks": 1,
+      "days_to_departure": 27,
+      "checks": 2,
       "latest": {
-        "date": "2026-11-11",
-        "price": 302.0,
+        "date": "2026-12-12",
+        "price": 307.0,
         "airline": "AirAsia",
-        "flight_no": "",
-        "dep_time": "16:00"
+        "flight_no": "AK 5140",
+        "dep_time": "11:45"
       },
-      "previous_price": null,
-      "change_vs_prev": null,
+      "previous_price": 302.0,
+      "change_vs_prev": 5.0,
       "first_price": 302.0,
-      "change_vs_first": 0.0,
+      "change_vs_first": 5.0,
       "low": 302.0,
-      "high": 302.0,
+      "high": 307.0,
       "series": [
         [
           "2026-11-11",
           302.0
+        ],
+        [
+          "2026-12-12",
+          307.0
         ]
       ],
       "offers": [
         {
           "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "16:00",
-          "price": 302.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "19:10",
-          "price": 302.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "06:05",
-          "price": 302.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "07:00",
-          "price": 302.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "08:00",
-          "price": 302.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "09:20",
-          "price": 302.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "10:05",
-          "price": 302.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
+          "flight_no": "AK 5140",
           "dep_time": "11:45",
-          "price": 302.0
+          "price": 307.0
         },
         {
           "airline": "AirAsia",
-          "flight_no": "",
+          "flight_no": "AK 5138",
           "dep_time": "13:40",
-          "price": 302.0
+          "price": 307.0
         },
         {
           "airline": "AirAsia",
-          "flight_no": "",
+          "flight_no": "AK 5133",
           "dep_time": "15:05",
-          "price": 302.0
+          "price": 307.0
         },
         {
           "airline": "AirAsia",
-          "flight_no": "",
+          "flight_no": "AK 5104",
+          "dep_time": "07:00",
+          "price": 307.0
+        },
+        {
+          "airline": "AirAsia",
+          "flight_no": "AK 5106",
+          "dep_time": "08:00",
+          "price": 307.0
+        },
+        {
+          "airline": "AirAsia",
+          "flight_no": "AK 5142",
           "dep_time": "17:30",
-          "price": 302.0
+          "price": 307.0
         },
         {
           "airline": "AirAsia",
-          "flight_no": "",
+          "flight_no": "AK 5114",
+          "dep_time": "19:10",
+          "price": 307.0
+        },
+        {
+          "airline": "AirAsia",
+          "flight_no": "AK 5130",
           "dep_time": "20:10",
-          "price": 302.0
+          "price": 307.0
+        },
+        {
+          "airline": "Malaysia Airlines",
+          "flight_no": "MH 2616",
+          "dep_time": "14:25",
+          "price": 331.0
+        },
+        {
+          "airline": "AirAsia",
+          "flight_no": "AK 5110",
+          "dep_time": "10:05",
+          "price": 361.0
+        },
+        {
+          "airline": "Malaysia Airlines",
+          "flight_no": "MH 2646",
+          "dep_time": "11:15",
+          "price": 390.0
+        },
+        {
+          "airline": "Malaysia Airlines",
+          "flight_no": "MH 2640",
+          "dep_time": "15:40",
+          "price": 390.0
         }
       ],
       "insight": {
-        "price_level": "high",
-        "lowest_price": "302",
-        "typical_low": "",
-        "typical_high": ""
+        "price_level": "typical",
+        "lowest_price": "307",
+        "typical_low": "145",
+        "typical_high": "310"
       },
-      "google_history": [],
+      "google_history": [
+        [
+          "2026-10-11",
+          250
+        ],
+        [
+          "2026-10-12",
+          250
+        ],
+        [
+          "2026-10-13",
+          250
+        ],
+        [
+          "2026-10-14",
+          250
+        ],
+        [
+          "2026-10-15",
+          250
+        ],
+        [
+          "2026-10-16",
+          250
+        ],
+        [
+          "2026-10-17",
+          250
+        ],
+        [
+          "2026-10-18",
+          250
+        ],
+        [
+          "2026-10-19",
+          313
+        ],
+        [
+          "2026-10-20",
+          313
+        ],
+        [
+          "2026-10-21",
+          313
+        ],
+        [
+          "2026-10-22",
+          313
+        ],
+        [
+          "2026-10-23",
+          324
+        ],
+        [
+          "2026-10-24",
+          324
+        ],
+        [
+          "2026-10-25",
+          324
+        ],
+        [
+          "2026-10-26",
+          324
+        ],
+        [
+          "2026-10-27",
+          324
+        ],
+        [
+          "2026-10-28",
+          324
+        ],
+        [
+          "2026-10-29",
+          324
+        ],
+        [
+          "2026-10-30",
+          324
+        ],
+        [
+          "2026-10-31",
+          324
+        ],
+        [
+          "2026-11-01",
+          277
+        ],
+        [
+          "2026-11-02",
+          277
+        ],
+        [
+          "2026-11-03",
+          277
+        ],
+        [
+          "2026-11-04",
+          277
+        ],
+        [
+          "2026-11-05",
+          277
+        ],
+        [
+          "2026-11-06",
+          282
+        ],
+        [
+          "2026-11-07",
+          282
+        ],
+        [
+          "2026-11-08",
+          282
+        ],
+        [
+          "2026-11-09",
+          268
+        ],
+        [
+          "2026-11-10",
+          268
+        ],
+        [
+          "2026-11-11",
+          302
+        ],
+        [
+          "2026-11-12",
+          302
+        ],
+        [
+          "2026-11-13",
+          302
+        ],
+        [
+          "2026-11-14",
+          268
+        ],
+        [
+          "2026-11-15",
+          268
+        ],
+        [
+          "2026-11-16",
+          268
+        ],
+        [
+          "2026-11-17",
+          268
+        ],
+        [
+          "2026-11-18",
+          268
+        ],
+        [
+          "2026-11-19",
+          268
+        ],
+        [
+          "2026-11-20",
+          268
+        ],
+        [
+          "2026-11-21",
+          268
+        ],
+        [
+          "2026-11-22",
+          268
+        ],
+        [
+          "2026-11-23",
+          280
+        ],
+        [
+          "2026-11-24",
+          280
+        ],
+        [
+          "2026-11-25",
+          280
+        ],
+        [
+          "2026-11-26",
+          280
+        ],
+        [
+          "2026-11-27",
+          283
+        ],
+        [
+          "2026-11-28",
+          283
+        ],
+        [
+          "2026-11-29",
+          283
+        ],
+        [
+          "2026-11-30",
+          240
+        ],
+        [
+          "2026-12-01",
+          240
+        ],
+        [
+          "2026-12-02",
+          249
+        ],
+        [
+          "2026-12-03",
+          249
+        ],
+        [
+          "2026-12-04",
+          249
+        ],
+        [
+          "2026-12-05",
+          249
+        ],
+        [
+          "2026-12-06",
+          249
+        ],
+        [
+          "2026-12-07",
+          249
+        ],
+        [
+          "2026-12-08",
+          249
+        ],
+        [
+          "2026-12-09",
+          283
+        ],
+        [
+          "2026-12-10",
+          283
+        ],
+        [
+          "2026-12-11",
+          307
+        ]
+      ],
       "stats": {
-        "rises": 0,
+        "rises": 1,
         "drops": 0,
         "unchanged": 0,
-        "avg_rise": null,
+        "avg_rise": 5.0,
         "avg_drop": null,
-        "rise_share": null
+        "rise_share": 1.0
       },
-      "signal": "WAIT",
+      "signal": "WATCH",
       "reasons": [
-        "Google rates this price as high for the route."
+        "Still collecting history (2 of 14 daily checks needed for the trend rule).",
+        "Google rates this price as typical (typical RM 145 to 310)."
       ],
       "forecast": {
         "expected_7d": null,
@@ -9904,7 +10667,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-01-10",
-      "days_to_departure": 30,
+      "days_to_departure": 29,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -10028,7 +10791,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-01-12",
-      "days_to_departure": 32,
+      "days_to_departure": 31,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -10152,7 +10915,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-01-14",
-      "days_to_departure": 34,
+      "days_to_departure": 33,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -10276,7 +11039,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-01-16",
-      "days_to_departure": 36,
+      "days_to_departure": 35,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -10400,7 +11163,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-01-18",
-      "days_to_departure": 38,
+      "days_to_departure": 37,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -10524,7 +11287,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-01-20",
-      "days_to_departure": 40,
+      "days_to_departure": 39,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -10648,7 +11411,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-01-22",
-      "days_to_departure": 42,
+      "days_to_departure": 41,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -10772,7 +11535,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-01-24",
-      "days_to_departure": 44,
+      "days_to_departure": 43,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -10896,7 +11659,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-01-26",
-      "days_to_departure": 46,
+      "days_to_departure": 45,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -11020,7 +11783,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-01-28",
-      "days_to_departure": 48,
+      "days_to_departure": 47,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -11144,7 +11907,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-01-30",
-      "days_to_departure": 50,
+      "days_to_departure": 49,
       "checks": 23,
       "latest": {
         "date": "2026-12-04",
@@ -11602,7 +12365,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-02-01",
-      "days_to_departure": 52,
+      "days_to_departure": 51,
       "checks": 6,
       "latest": {
         "date": "2026-12-11",
@@ -11996,17 +12759,17 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-02-03",
-      "days_to_departure": 54,
-      "checks": 1,
+      "days_to_departure": 53,
+      "checks": 2,
       "latest": {
-        "date": "2026-11-11",
+        "date": "2026-12-12",
         "price": 613.0,
         "airline": "AirAsia",
-        "flight_no": "",
-        "dep_time": "06:05"
+        "flight_no": "AK 5136",
+        "dep_time": "09:20"
       },
-      "previous_price": null,
-      "change_vs_prev": null,
+      "previous_price": 613.0,
+      "change_vs_prev": 0.0,
       "first_price": 613.0,
       "change_vs_first": 0.0,
       "low": 613.0,
@@ -12015,96 +12778,349 @@
         [
           "2026-11-11",
           613.0
+        ],
+        [
+          "2026-12-12",
+          613.0
         ]
       ],
       "offers": [
         {
           "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "06:05",
-          "price": 613.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "07:00",
-          "price": 613.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
-          "dep_time": "08:00",
-          "price": 613.0
-        },
-        {
-          "airline": "AirAsia",
-          "flight_no": "",
+          "flight_no": "AK 5136",
           "dep_time": "09:20",
           "price": 613.0
         },
         {
           "airline": "AirAsia",
-          "flight_no": "",
+          "flight_no": "AK 5104",
+          "dep_time": "07:00",
+          "price": 613.0
+        },
+        {
+          "airline": "AirAsia",
+          "flight_no": "AK 5106",
+          "dep_time": "08:00",
+          "price": 613.0
+        },
+        {
+          "airline": "AirAsia",
+          "flight_no": "AK 5110",
           "dep_time": "10:05",
           "price": 613.0
         },
         {
           "airline": "AirAsia",
-          "flight_no": "",
+          "flight_no": "AK 5140",
           "dep_time": "11:45",
           "price": 613.0
         },
         {
           "airline": "AirAsia",
-          "flight_no": "",
+          "flight_no": "AK 5138",
           "dep_time": "13:40",
           "price": 613.0
         },
         {
           "airline": "AirAsia",
-          "flight_no": "",
+          "flight_no": "AK 5133",
           "dep_time": "15:05",
           "price": 613.0
         },
         {
           "airline": "AirAsia",
-          "flight_no": "",
+          "flight_no": "AK 5112",
           "dep_time": "16:00",
           "price": 613.0
         },
         {
           "airline": "AirAsia",
-          "flight_no": "",
+          "flight_no": "AK 5142",
           "dep_time": "17:30",
           "price": 613.0
         },
         {
           "airline": "AirAsia",
-          "flight_no": "",
+          "flight_no": "AK 5114",
           "dep_time": "19:10",
           "price": 613.0
         },
         {
           "airline": "AirAsia",
-          "flight_no": "",
+          "flight_no": "AK 5130",
           "dep_time": "20:10",
           "price": 613.0
+        },
+        {
+          "airline": "Malaysia Airlines",
+          "flight_no": "MH 2612",
+          "dep_time": "08:25",
+          "price": 639.0
         }
       ],
       "insight": {
         "price_level": "high",
         "lowest_price": "613",
-        "typical_low": "",
-        "typical_high": ""
+        "typical_low": "145",
+        "typical_high": "320"
       },
-      "google_history": [],
+      "google_history": [
+        [
+          "2026-10-11",
+          544
+        ],
+        [
+          "2026-10-12",
+          544
+        ],
+        [
+          "2026-10-13",
+          608
+        ],
+        [
+          "2026-10-14",
+          289
+        ],
+        [
+          "2026-10-15",
+          608
+        ],
+        [
+          "2026-10-16",
+          608
+        ],
+        [
+          "2026-10-17",
+          608
+        ],
+        [
+          "2026-10-18",
+          608
+        ],
+        [
+          "2026-10-19",
+          608
+        ],
+        [
+          "2026-10-20",
+          608
+        ],
+        [
+          "2026-10-21",
+          608
+        ],
+        [
+          "2026-10-22",
+          608
+        ],
+        [
+          "2026-10-23",
+          355
+        ],
+        [
+          "2026-10-24",
+          608
+        ],
+        [
+          "2026-10-25",
+          608
+        ],
+        [
+          "2026-10-26",
+          608
+        ],
+        [
+          "2026-10-27",
+          608
+        ],
+        [
+          "2026-10-28",
+          608
+        ],
+        [
+          "2026-10-29",
+          608
+        ],
+        [
+          "2026-10-30",
+          608
+        ],
+        [
+          "2026-10-31",
+          608
+        ],
+        [
+          "2026-11-01",
+          608
+        ],
+        [
+          "2026-11-02",
+          608
+        ],
+        [
+          "2026-11-03",
+          608
+        ],
+        [
+          "2026-11-04",
+          608
+        ],
+        [
+          "2026-11-05",
+          608
+        ],
+        [
+          "2026-11-06",
+          355
+        ],
+        [
+          "2026-11-07",
+          613
+        ],
+        [
+          "2026-11-08",
+          613
+        ],
+        [
+          "2026-11-09",
+          613
+        ],
+        [
+          "2026-11-10",
+          613
+        ],
+        [
+          "2026-11-11",
+          613
+        ],
+        [
+          "2026-11-12",
+          613
+        ],
+        [
+          "2026-11-13",
+          613
+        ],
+        [
+          "2026-11-14",
+          613
+        ],
+        [
+          "2026-11-15",
+          613
+        ],
+        [
+          "2026-11-16",
+          613
+        ],
+        [
+          "2026-11-17",
+          613
+        ],
+        [
+          "2026-11-18",
+          300
+        ],
+        [
+          "2026-11-19",
+          613
+        ],
+        [
+          "2026-11-20",
+          613
+        ],
+        [
+          "2026-11-21",
+          613
+        ],
+        [
+          "2026-11-22",
+          613
+        ],
+        [
+          "2026-11-23",
+          613
+        ],
+        [
+          "2026-11-24",
+          331
+        ],
+        [
+          "2026-11-25",
+          613
+        ],
+        [
+          "2026-11-26",
+          613
+        ],
+        [
+          "2026-11-27",
+          613
+        ],
+        [
+          "2026-11-28",
+          613
+        ],
+        [
+          "2026-11-29",
+          613
+        ],
+        [
+          "2026-11-30",
+          613
+        ],
+        [
+          "2026-12-01",
+          613
+        ],
+        [
+          "2026-12-02",
+          613
+        ],
+        [
+          "2026-12-03",
+          613
+        ],
+        [
+          "2026-12-04",
+          613
+        ],
+        [
+          "2026-12-05",
+          613
+        ],
+        [
+          "2026-12-06",
+          613
+        ],
+        [
+          "2026-12-07",
+          613
+        ],
+        [
+          "2026-12-08",
+          613
+        ],
+        [
+          "2026-12-09",
+          613
+        ],
+        [
+          "2026-12-10",
+          613
+        ],
+        [
+          "2026-12-11",
+          613
+        ]
+      ],
       "stats": {
         "rises": 0,
         "drops": 0,
-        "unchanged": 0,
+        "unchanged": 1,
         "avg_rise": null,
         "avg_drop": null,
-        "rise_share": null
+        "rise_share": 0.0
       },
       "signal": "WAIT",
       "reasons": [
@@ -12120,7 +13136,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-02-05",
-      "days_to_departure": 56,
+      "days_to_departure": 55,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -12244,7 +13260,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-02-07",
-      "days_to_departure": 58,
+      "days_to_departure": 57,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -12368,7 +13384,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-02-09",
-      "days_to_departure": 60,
+      "days_to_departure": 59,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -12493,7 +13509,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-02-11",
-      "days_to_departure": 62,
+      "days_to_departure": 61,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -12618,7 +13634,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-02-13",
-      "days_to_departure": 64,
+      "days_to_departure": 63,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -12743,7 +13759,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-02-15",
-      "days_to_departure": 66,
+      "days_to_departure": 65,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -12868,7 +13884,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-02-17",
-      "days_to_departure": 68,
+      "days_to_departure": 67,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -12993,7 +14009,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-02-19",
-      "days_to_departure": 70,
+      "days_to_departure": 69,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -13118,7 +14134,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-02-21",
-      "days_to_departure": 72,
+      "days_to_departure": 71,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -13243,7 +14259,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-02-23",
-      "days_to_departure": 74,
+      "days_to_departure": 73,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -13368,7 +14384,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-02-25",
-      "days_to_departure": 76,
+      "days_to_departure": 75,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
@@ -13493,7 +14509,7 @@
       "from": "KUL",
       "to": "BKI",
       "travel_date": "2027-02-27",
-      "days_to_departure": 78,
+      "days_to_departure": 77,
       "checks": 1,
       "latest": {
         "date": "2026-11-11",
