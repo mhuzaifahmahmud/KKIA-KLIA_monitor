@@ -1,15 +1,9 @@
 {
-  "KK to KUL|2026-12-13": {
-    "signal": "BOOK NOW",
-    "low": 372.0,
-    "price": 615.0,
-    "date": "2026-12-13"
-  },
   "KK to KUL|2026-12-15": {
     "signal": "BOOK NOW",
     "low": 372.0,
-    "price": 372.0,
-    "date": "2026-11-11"
+    "price": 447.0,
+    "date": "2026-12-14"
   },
   "KK to KUL|2026-12-17": {
     "signal": "BOOK NOW",
@@ -24,7 +18,7 @@
     "date": "2026-11-11"
   },
   "KK to KUL|2026-12-21": {
-    "signal": "BOOK SOON",
+    "signal": "BOOK NOW",
     "low": 372.0,
     "price": 372.0,
     "date": "2026-11-11"
@@ -66,7 +60,7 @@
     "date": "2026-12-05"
   },
   "KK to KUL|2027-01-04": {
-    "signal": "WAIT",
+    "signal": "BOOK SOON",
     "low": 249.0,
     "price": 361.0,
     "date": "2026-12-09"
@@ -78,10 +72,10 @@
     "date": "2026-12-11"
   },
   "KK to KUL|2027-01-08": {
-    "signal": "BOOK NOW",
+    "signal": "WAIT",
     "low": 307.0,
-    "price": 307.0,
-    "date": "2026-12-13"
+    "price": 361.0,
+    "date": "2026-12-14"
   },
   "KK to KUL|2027-01-10": {
     "signal": "WAIT",
@@ -159,7 +153,7 @@
     "signal": "WAIT",
     "low": 302.0,
     "price": 307.0,
-    "date": "2026-12-13"
+    "date": "2026-12-14"
   },
   "KK to KUL|2027-02-05": {
     "signal": "WAIT",
@@ -233,17 +227,11 @@
     "price": 299.0,
     "date": "2026-11-11"
   },
-  "KUL to KK|2026-12-13": {
-    "signal": "BOOK NOW",
-    "low": 414.0,
-    "price": 797.0,
-    "date": "2026-12-13"
-  },
   "KUL to KK|2026-12-15": {
     "signal": "BOOK NOW",
     "low": 457.0,
-    "price": 457.0,
-    "date": "2026-11-11"
+    "price": 1390.0,
+    "date": "2026-12-14"
   },
   "KUL to KK|2026-12-17": {
     "signal": "BOOK NOW",
@@ -258,7 +246,7 @@
     "date": "2026-11-11"
   },
   "KUL to KK|2026-12-21": {
-    "signal": "BOOK SOON",
+    "signal": "BOOK NOW",
     "low": 406.0,
     "price": 406.0,
     "date": "2026-11-11"
@@ -300,7 +288,7 @@
     "date": "2026-12-04"
   },
   "KUL to KK|2027-01-04": {
-    "signal": "WATCH",
+    "signal": "BOOK SOON",
     "low": 249.0,
     "price": 307.0,
     "date": "2026-12-09"
@@ -312,10 +300,10 @@
     "date": "2026-12-11"
   },
   "KUL to KK|2027-01-08": {
-    "signal": "BOOK NOW",
+    "signal": "WATCH",
     "low": 297.0,
-    "price": 297.0,
-    "date": "2026-12-13"
+    "price": 307.0,
+    "date": "2026-12-14"
   },
   "KUL to KK|2027-01-10": {
     "signal": "WAIT",
@@ -393,7 +381,7 @@
     "signal": "WAIT",
     "low": 613.0,
     "price": 613.0,
-    "date": "2026-12-13"
+    "date": "2026-12-14"
   },
   "KUL to KK|2027-02-05": {
     "signal": "WAIT",
