@@ -310,3 +310,9 @@ check_date,route,travel_date,price_level,lowest_price,typical_low,typical_high
 2026-12-19,KUL to KK,2026-12-19,high,1727,320,510
 2026-12-19,KUL to KK,2027-01-12,typical,283,145,320
 2026-12-19,KUL to KK,2027-02-05,high,506,145,380
+2026-12-20,KK to KUL,2026-12-21,,,,
+2026-12-20,KK to KUL,2027-01-12,typical,245,145,330
+2026-12-20,KK to KUL,2027-02-05,typical,307,145,310
+2026-12-20,KUL to KK,2026-12-21,,,,
+2026-12-20,KUL to KK,2027-01-12,typical,283,145,320
+2026-12-20,KUL to KK,2027-02-05,high,506,145,380

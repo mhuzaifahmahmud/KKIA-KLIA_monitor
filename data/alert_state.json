@@ -1,15 +1,9 @@
 {
-  "KK to KUL|2026-12-19": {
-    "signal": "BOOK NOW",
-    "low": 350.0,
-    "price": 350.0,
-    "date": "2026-12-19"
-  },
   "KK to KUL|2026-12-21": {
     "signal": "BOOK NOW",
-    "low": 372.0,
-    "price": 372.0,
-    "date": "2026-11-11"
+    "low": 323.0,
+    "price": 323.0,
+    "date": "2026-12-20"
   },
   "KK to KUL|2026-12-23": {
     "signal": "BOOK NOW",
@@ -24,7 +18,7 @@
     "date": "2026-11-11"
   },
   "KK to KUL|2026-12-27": {
-    "signal": "BOOK SOON",
+    "signal": "BOOK NOW",
     "low": 414.0,
     "price": 414.0,
     "date": "2026-11-11"
@@ -75,7 +69,7 @@
     "signal": "BOOK NOW",
     "low": 245.0,
     "price": 245.0,
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   "KK to KUL|2027-01-14": {
     "signal": "WAIT",
@@ -144,10 +138,10 @@
     "date": "2026-12-17"
   },
   "KK to KUL|2027-02-05": {
-    "signal": "BOOK NOW",
+    "signal": "WATCH",
     "low": 264.0,
-    "price": 264.0,
-    "date": "2026-12-19"
+    "price": 307.0,
+    "date": "2026-12-20"
   },
   "KK to KUL|2027-02-07": {
     "signal": "WAIT",
@@ -215,17 +209,11 @@
     "price": 299.0,
     "date": "2026-11-11"
   },
-  "KUL to KK|2026-12-19": {
-    "signal": "BOOK NOW",
-    "low": 525.0,
-    "price": 1727.0,
-    "date": "2026-12-19"
-  },
   "KUL to KK|2026-12-21": {
     "signal": "BOOK NOW",
     "low": 406.0,
-    "price": 406.0,
-    "date": "2026-11-11"
+    "price": 980.0,
+    "date": "2026-12-20"
   },
   "KUL to KK|2026-12-23": {
     "signal": "BOOK NOW",
@@ -240,7 +228,7 @@
     "date": "2026-11-11"
   },
   "KUL to KK|2026-12-27": {
-    "signal": "BOOK SOON",
+    "signal": "BOOK NOW",
     "low": 414.0,
     "price": 414.0,
     "date": "2026-11-11"
@@ -291,7 +279,7 @@
     "signal": "WATCH",
     "low": 245.0,
     "price": 283.0,
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   "KUL to KK|2027-01-14": {
     "signal": "WAIT",
@@ -363,7 +351,7 @@
     "signal": "BOOK NOW",
     "low": 506.0,
     "price": 506.0,
-    "date": "2026-12-19"
+    "date": "2026-12-20"
   },
   "KUL to KK|2027-02-07": {
     "signal": "WAIT",
