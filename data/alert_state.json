@@ -2,8 +2,8 @@
   "KK to KUL|2026-12-29": {
     "signal": "BOOK NOW",
     "low": 332.0,
-    "price": 332.0,
-    "date": "2026-12-28"
+    "price": 426.0,
+    "date": "2026-12-29"
   },
   "KK to KUL|2026-12-31": {
     "signal": "BOOK NOW",
@@ -60,10 +60,10 @@
     "date": "2026-12-27"
   },
   "KK to KUL|2027-01-18": {
-    "signal": "BOOK SOON",
-    "low": 264.0,
-    "price": 264.0,
-    "date": "2026-12-28"
+    "signal": "BOOK NOW",
+    "low": 250.0,
+    "price": 250.0,
+    "date": "2026-12-29"
   },
   "KK to KUL|2027-01-20": {
     "signal": "WAIT",
@@ -123,7 +123,7 @@
     "signal": "BOOK NOW",
     "low": 307.0,
     "price": 307.0,
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   "KK to KUL|2027-02-09": {
     "signal": "WAIT",
@@ -188,8 +188,8 @@
   "KUL to KK|2026-12-29": {
     "signal": "BOOK NOW",
     "low": 330.0,
-    "price": 330.0,
-    "date": "2026-12-28"
+    "price": 452.0,
+    "date": "2026-12-29"
   },
   "KUL to KK|2026-12-31": {
     "signal": "BOOK NOW",
@@ -246,10 +246,10 @@
     "date": "2026-12-27"
   },
   "KUL to KK|2027-01-18": {
-    "signal": "BOOK SOON",
+    "signal": "BOOK NOW",
     "low": 249.0,
     "price": 249.0,
-    "date": "2026-12-28"
+    "date": "2026-12-29"
   },
   "KUL to KK|2027-01-20": {
     "signal": "WAIT",
@@ -307,9 +307,9 @@
   },
   "KUL to KK|2027-02-07": {
     "signal": "BOOK NOW",
-    "low": 364.0,
-    "price": 364.0,
-    "date": "2026-12-28"
+    "low": 361.0,
+    "price": 361.0,
+    "date": "2026-12-29"
   },
   "KUL to KK|2027-02-09": {
     "signal": "WATCH",
